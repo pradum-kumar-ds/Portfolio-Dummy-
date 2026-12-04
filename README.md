@@ -1,2 +1,0 @@
-# Portfolio-Dummy-
-My portfolio 
